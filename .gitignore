@@ -1,0 +1,6 @@
+#build files
+*.class
+
+#runtime data
+*.txt
+
